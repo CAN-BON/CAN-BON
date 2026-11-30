@@ -22,7 +22,11 @@ members:
   - name: "Marie-Eve Neron"
     bio: "Environnement et Changement climatique Canada"
     image_name: "marie-eve-neron.jpeg"
-
+    
+  - name: "Paige Olmsted"
+    bio: "Nature Investment Hub"
+    image_name: "paige-olmsted.jpeg"
+    
   - name: "Brenda Parlee"
     bio: "Université McGill"
     image_name: "brenda-parlee.jpg"
@@ -30,10 +34,6 @@ members:
   - name: "Jeff Saarela"
     bio: "Musée canadien de la nature"
     image_name: "jeff-saarela.jpg"
-
-  - name: "Hamish Stewart"
-    bio: "Nature Investment Hub"
-    image_name: "hamish-stewart.png"
 
   - name: "Maxence St-Onge"
     bio: "Observatoire global du Saint-Laurent (OGSL)"
