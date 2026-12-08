@@ -1,0 +1,8 @@
+introduction : 
+  title: "Contactez nous"
+
+columns : 
+  email : "**Contactez** l'organisme de coordination ici : [charlotte.lombardi@mcgill.ca](mailto:charlotte.lombardi@mcgill.ca)"
+  subscribe: "**Inscrivez-vous** à l'infolettre pour recevoir des mises à jour sur le projet CAN BON :"
+  address: "**CAN BON**<br>Stewart Biology Building, Université McGill<br>1205 Docteur Penfield<br>Montréal, Québec, Canada H3A 1B1"
+  land_acknowledgement : "CAN BON est hébergé à l'Université McGill, un lieu qui a longtemps servi de point de rencontre et d'échange entre les peuples autochtones, notamment les nations Haudenosaunee et Anishinabeg. Nous reconnaissons et remercions les divers peuples autochtones dont la présence marque ce territoire sur lequel se rassemblent aujourd'hui les peuples du monde entier."

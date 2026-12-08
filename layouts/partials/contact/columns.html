@@ -1,0 +1,21 @@
+{{ $lang := .Site.Language.Lang }}
+{{ $d := index hugo.Data $lang "contact" "columns" }}
+
+<div class="contact-page main-content">
+    <div class="columns">
+        <div class="column-left">
+            <p>{{ $d.email | markdownify }}</p>
+            <p>{{ $d.subscribe | markdownify }}</p>
+            <div class="resource-item newsletter-signup">
+                <div id="nvkEmbedfc095d9358047089d816a5f79fce2410" class="nvkEmbed">        
+                </div>
+                <script async src="https://e1.envoke.com/ext/embed/engagements/fc095d9358047089d816a5f79fce2410.js"></script>
+            </div>
+        </div>
+        <div class="column-right">
+            <p>{{ $d.address | markdownify }}</p>
+            <div class="divider"></div>
+            <p>{{ $d.land_acknowledgement }}</p>
+        </div>
+    </div>
+</div>

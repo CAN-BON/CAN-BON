@@ -6,6 +6,8 @@ header:
   home_link: ""
   about: "About us"
   about_link: "about/"
+  contact: "Contact"
+  contact_link: "contact/"
   resources: "Resources"
   resources_link: "resources/"
   summit: "Design Summit"

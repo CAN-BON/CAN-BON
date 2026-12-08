@@ -13,9 +13,16 @@
         <!-- page links: inline on desktop, dropdown on tablet/phone -->
         <nav class="nav-links" id="nav-links">
             <a href="{{ $d.home_link | absLangURL }}" class="navbar-link {{ if eq .Permalink ($d.home_link | absLangURL) }}active{{ end }}">{{ $d.home }}</a>
-            <a href="{{ $d.about_link | absLangURL }}" class="navbar-link {{ if hasPrefix .Permalink ($d.about_link | absLangURL) }}active{{ end }}">{{ $d.about }}</a>
+            <!-- <a href="{{ $d.about_link | absLangURL }}" class="navbar-link {{ if hasPrefix .Permalink ($d.about_link | absLangURL) }}active{{ end }}">{{ $d.about }}</a> -->
+             <div class="nav-dropdown">
+                <a href="{{ $d.about_link | absLangURL }}" class="navbar-link {{ if or (hasPrefix .Permalink ($d.about_link | absLangURL)) (hasPrefix .Permalink ($d.contact_link | absLangURL)) }}active{{ end }}">{{ $d.about }}</a>
+                <div class="nav-submenu">
+                    <a href="{{ $d.contact_link | absLangURL }}" class="navbar-link {{ if hasPrefix .Permalink ($d.contact_link | absLangURL) }}active{{ end }}">{{ $d.contact }}</a>
+                </div>
+            </div>
             <a href="{{ $d.resources_link | absLangURL }}" class="navbar-link {{ if hasPrefix .Permalink ($d.resources_link | absLangURL) }}active{{ end }}">{{ $d.resources }}</a>
             <a href="{{ $d.summit_link | absLangURL }}" class="navbar-link {{ if hasPrefix .Permalink ($d.summit_link | absLangURL) }}active{{ end }}">{{ $d.summit }}</a>
+            <a href="{{ $d.contact_link | absLangURL }}" class="navbar-link contact {{ if hasPrefix .Permalink ($d.contact_link | absLangURL) }}active{{ end }}">{{ $d.contact }}</a>
         </nav>
 
         {{ range .Translations }}
